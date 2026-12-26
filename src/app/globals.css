@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Texi-Man visual identity: Teranga green + Soleil gold, on Dakar night ink. */
+@theme {
+  --color-teranga: #0b7a3b;
+  --color-teranga-dark: #075c2b;
+  --color-soleil: #f7c600;
+  --color-nuit: #0f1d17;
+  --color-amber-400: #ffd84d;
+  --color-amber-500: #f7c600;
+  --color-amber-700: #8a6500;
+}
